@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pickleDB
-  version: "1.6"
+  version: "1.6.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name | lower }}/${{ name | lower }}-${{ version }}.tar.gz
-  sha256: 0a1311e932d92fb66ce6eeb7f6a9af56852dffa2054b6021ba3563402d5219e2
+  sha256: f546cabd4d1442375d3b4b99a4859b775c76b2bb905611c02e4c3a7ce903c864
 
 build:
   number: 0
@@ -31,7 +31,7 @@ tests:
   - python:
       imports:
         - pickledb
-      python_version: 
+      python_version:
         - ${{ python_min }}.*
         - '*'
 
